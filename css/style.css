@@ -1,0 +1,135 @@
+
+/* =================================
+   ACADEMIC RESOURCES PAGE
+================================= */
+
+.resources-intro {
+    text-align: center;
+    color: #65758b;
+    margin-bottom: 35px;
+    font-size: 16px;
+}
+
+.resource-icon {
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+.resource-section {
+    margin-top: 55px;
+    scroll-margin-top: 25px;
+}
+
+.resource-section h2 {
+    color: #102a43;
+    margin-bottom: 22px;
+    font-size: 27px;
+}
+
+.resource-detail {
+    background: #ffffff;
+    padding: 28px;
+    border-radius: 12px;
+    border-left: 5px solid #45c4b0;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.07);
+}
+
+.resource-detail h3 {
+    color: #176b87;
+    margin-bottom: 12px;
+}
+
+.resource-detail p {
+    color: #65758b;
+    margin-bottom: 15px;
+}
+
+.resource-status {
+    display: inline-block;
+    background: #e0f5f1;
+    color: #176b87;
+    padding: 6px 13px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+/* CONTACT PAGE */
+.contact-container {
+    max-width: 1100px;
+    margin: 50px auto;
+    padding: 20px;
+    display: grid;
+    grid-template-columns: 1fr 1.3fr;
+    gap: 35px;
+}
+
+.contact-info,
+.contact-form-section {
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+}
+
+.contact-info h2,
+.contact-form-section h2 {
+    color: #123456;
+    margin-bottom: 20px;
+}
+
+.contact-info p {
+    line-height: 1.7;
+    margin-bottom: 15px;
+}
+
+.contact-item {
+    margin-top: 25px;
+}
+
+.contact-item h3 {
+    color: #123456;
+    margin-bottom: 8px;
+}
+
+.contact-form-section form {
+    display: flex;
+    flex-direction: column;
+}
+
+.contact-form-section label {
+    margin: 12px 0 6px;
+    font-weight: bold;
+}
+
+.contact-form-section input,
+.contact-form-section textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font: inherit;
+}
+
+.contact-form-section textarea {
+    resize: vertical;
+}
+
+.contact-form-section .btn {
+    margin-top: 20px;
+    border: none;
+    cursor: pointer;
+}
+
+.form-message {
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+/* Responsive Contact Page */
+@media (max-width: 750px) {
+    .contact-container {
+        grid-template-columns: 1fr;
+        margin: 20px auto;
+    }
+}

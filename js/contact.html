@@ -1,0 +1,114 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Student Information Portal</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="logo">Student Portal</div>
+
+        <button class="menu-btn" id="menuBtn" aria-label="Toggle navigation" aria-expanded="false">
+            ☰
+        </button>
+
+        <ul class="nav-links" id="navLinks">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="announcements.html">Announcements</a></li>
+            <li><a href="resources.html">Resources</a></li>
+            <li><a href="contact.html" class="active">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Page Header -->
+    <header class="page-hero">
+        <h1>Contact Us</h1>
+        <p>We are here to help you. Send us your questions or feedback.</p>
+    </header>
+
+    <!-- Contact Section -->
+    <main class="contact-container">
+
+        <section class="contact-info">
+            <h2>Get in Touch</h2>
+            <p>
+                If you have questions, suggestions, or need student support,
+                please contact us using the form.
+            </p>
+
+            <div class="contact-item">
+                <h3>📧 Email</h3>
+                <p>studentportal@example.com</p>
+            </div>
+
+            <div class="contact-item">
+                <h3>📍 Location</h3>
+                <p>Student Support Office</p>
+            </div>
+
+            <div class="contact-item">
+                <h3>🕒 Office Hours</h3>
+                <p>Monday – Friday</p>
+                <p>8:30 AM – 5:30 PM</p>
+            </div>
+        </section>
+
+        <!-- Contact Form -->
+        <section class="contact-form-section">
+            <h2>Send Us a Message</h2>
+
+            <form id="contactForm">
+                <label for="studentName">Full Name</label>
+                <input
+                    type="text"
+                    id="studentName"
+                    placeholder="Enter your full name"
+                    required
+                >
+
+                <label for="studentEmail">Email Address</label>
+                <input
+                    type="email"
+                    id="studentEmail"
+                    placeholder="Enter your email address"
+                    required
+                >
+
+                <label for="messageSubject">Subject</label>
+                <input
+                    type="text"
+                    id="messageSubject"
+                    placeholder="Enter message subject"
+                    required
+                >
+
+                <label for="studentMessage">Your Message</label>
+                <textarea
+                    id="studentMessage"
+                    rows="5"
+                    placeholder="Write your message here..."
+                    required
+                ></textarea>
+
+                <button type="submit" class="btn">Send Message</button>
+
+                <p id="formMessage" class="form-message" aria-live="polite"></p>
+            </form>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; <span id="currentYear"></span> Student Information Portal. All rights reserved.</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

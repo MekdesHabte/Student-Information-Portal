@@ -1,0 +1,107 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Student Information and Support Portal">
+    <title>Student Information Portal</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Header and Navigation -->
+    <header>
+        <nav class="navbar">
+            <div class="logo">Student Portal</div>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="announcements.html">Announcements</a></li>
+                <li><a href="resources.html">Resources</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+
+            <button class="menu-btn" id="menuBtn"
+                aria-label="Toggle navigation" aria-expanded="false">
+                ☰
+            </button>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <main>
+        <section class="hero">
+            <div class="hero-content">
+                <h1>Welcome to Student Information Portal</h1>
+
+                <p>
+                    Your central place for university announcements,
+                    academic resources, student information and support.
+                </p>
+
+                <a href="announcements.html" class="btn">
+                    Explore Announcements
+                </a>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section class="services">
+            <h2>Explore Our Portal</h2>
+
+            <div class="service-container">
+
+                <div class="service-card">
+                    <h3>About Us</h3>
+                    <p>
+                        Learn about our portal, its purpose
+                        and the services we provide.
+                    </p>
+                    <a href="about.html">Learn More</a>
+                    <button type="button" class="btn" id="welcomeBtn">
+                     Welcome Message
+                   </button>
+                </div>
+
+                <div class="service-card">
+                    <h3>Announcements</h3>
+                    <p>
+                        Stay updated with the latest university
+                        news and important announcements.
+                    </p>
+                    <a href="announcements.html">View Updates</a>
+                </div>
+
+                <div class="service-card">
+                    <h3>Academic Resources</h3>
+                    <p>
+                        Find useful academic materials
+                        and student learning resources.
+                    </p>
+                    <a href="resources.html">Explore Resources</a>
+                </div>
+
+                <div class="service-card">
+                    <h3>Student Support</h3>
+                    <p>
+                        Contact us for questions,
+                        feedback and student assistance.
+                    </p>
+                    <a href="contact.html">Contact Us</a>
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; <span id="currentYear"></span>
+           Student Information Portal. All rights reserved.</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

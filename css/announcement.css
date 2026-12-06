@@ -1,0 +1,80 @@
+
+/* =================================
+   ANNOUNCEMENTS PAGE
+================================= */
+
+.announcement-controls {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 30px;
+    flex-wrap: wrap;
+}
+
+.announcement-controls input,
+.announcement-controls select {
+    padding: 13px;
+    border: 1px solid #ccd6e0;
+    border-radius: 7px;
+    font-size: 15px;
+    background: white;
+}
+
+.announcement-controls input {
+    flex: 1;
+    min-width: 220px;
+}
+
+.announcement-controls select {
+    min-width: 180px;
+}
+
+.announcement-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.announcement-card {
+    text-align: left;
+}
+
+.announcement-date {
+    display: block;
+    color: #176b87;
+    font-size: 13px;
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+
+.category-label {
+    display: inline-block;
+    background: #e0f5f1;
+    color: #176b87;
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+    margin-top: 12px;
+}
+
+.no-results {
+    text-align: center;
+    color: #65758b;
+    padding: 25px;
+}
+
+@media (max-width: 650px) {
+    .announcement-container {
+        grid-template-columns: 1fr;
+    }
+
+    .announcement-controls {
+        flex-direction: column;
+    }
+
+    .announcement-controls input,
+    .announcement-controls select {
+        width: 100%;
+    }
+}
+   

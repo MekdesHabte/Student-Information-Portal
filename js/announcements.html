@@ -1,0 +1,129 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Latest student and university announcements">
+    <title>Announcements - Student Portal</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <nav class="navbar">
+            <div class="logo">Student Portal</div>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="announcements.html" class="active">Announcements</a></li>
+                <li><a href="resources.html">Resources</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+
+            <button class="menu-btn" id="menuBtn"
+                aria-label="Toggle navigation" aria-expanded="false">
+                ☰
+            </button>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- Page Heading -->
+        <section class="hero">
+            <div class="hero-content">
+                <h1>University Announcements</h1>
+                <p>Stay informed about the latest news and important updates.</p>
+            </div>
+        </section>
+
+        <!-- Search and Filter -->
+        <section class="services">
+
+            <h2>Latest Announcements</h2>
+
+            <div class="announcement-controls">
+                <input
+                    type="search"
+                    id="announcementSearch"
+                    placeholder="Search announcements..."
+                    aria-label="Search announcements">
+
+                <select id="categoryFilter" aria-label="Filter by category">
+                    <option value="all">All Categories</option>
+                    <option value="academic">Academic</option>
+                    <option value="event">Events</option>
+                    <option value="general">General</option>
+                </select>
+            </div>
+
+            <!-- Announcement Cards -->
+            <div class="announcement-container" id="announcementList">
+
+                <article class="service-card announcement-card"
+                    data-category="academic">
+                    <span class="announcement-date">December 10, 2026</span>
+                    <h3>Final Examination Information</h3>
+                    <p>
+                        Students are advised to check their examination
+                        schedules and prepare accordingly.
+                    </p>
+                    <span class="category-label">Academic</span>
+                </article>
+
+                <article class="service-card announcement-card"
+                    data-category="event">
+                    <span class="announcement-date">December 15, 2026</span>
+                    <h3>Student Technology Workshop</h3>
+                    <p>
+                        Join the student technology workshop to improve
+                        your digital and practical skills.
+                    </p>
+                    <span class="category-label">Events</span>
+                </article>
+
+                <article class="service-card announcement-card"
+                    data-category="general">
+                    <span class="announcement-date">December 18, 2026</span>
+                    <h3>Library Service Update</h3>
+                    <p>
+                        Students are encouraged to make use of
+                        available library and learning resources.
+                    </p>
+                    <span class="category-label">General</span>
+                </article>
+
+                <article class="service-card announcement-card"
+                    data-category="academic">
+                    <span class="announcement-date">December 20, 2026</span>
+                    <h3>Course Registration Reminder</h3>
+                    <p>
+                        Students should review their course registration
+                        information and report any issues.
+                    </p>
+                    <span class="category-label">Academic</span>
+                </article>
+
+            </div>
+
+            <p id="noAnnouncements" class="no-results" hidden>
+                No announcements found. Try another search.
+            </p>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; <span id="currentYear"></span>
+        Student Information Portal. All rights reserved.</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+
+</body>
+</html>
