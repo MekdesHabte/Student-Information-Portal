@@ -8,12 +8,12 @@
     <title>Student Information Portal</title>
     <link rel="stylesheet" href="css/style.css">
 </head>
-<body>
+<body class="home-page">
 
-    <!-- Header and Navigation -->
+    <!-- HEADER -->
     <header>
         <nav class="navbar">
-            <div class="logo">Student Portal</div>
+            <a href="index.html" class="logo">🎓 Student Portal</a>
 
             <ul class="nav-links" id="navLinks">
                 <li><a href="index.html" class="active">Home</a></li>
@@ -30,86 +30,172 @@
         </nav>
     </header>
 
-    <!-- Hero Section -->
     <main>
-        <section class="hero">
-            <div class="hero-content">
-                <h1>Welcome to Student Information Portal</h1>
 
+        <!-- WELCOME BANNER -->
+        <section class="home-banner">
+            <div class="banner-content">
+                <span class="banner-label">YOUR UNIVERSITY COMPANION</span>
+                <h1>Welcome to Your Student Portal</h1>
                 <p>
-                    Your central place for university announcements,
+                    Your one-stop destination for university announcements,
                     academic resources, student information and support.
                 </p>
-
-                <a href="announcements.html" class="btn">
-                    Explore Announcements
+                <a href="announcements.html" class="home-primary-btn">
+                    Explore Announcements →
                 </a>
             </div>
         </section>
 
-        <!-- Services Section -->
-        <section class="services">
-            <h2>Explore Our Portal</h2>
+        <!-- MAIN DASHBOARD -->
+        <section class="home-dashboard">
 
-            <div class="service-container">
-
-                <div class="service-card">
-                    <h3>About Us</h3>
-                    <p>
-                        Learn about our portal, its purpose
-                        and the services we provide.
-                    </p>
-                    <a href="about.html">Learn More</a>
-                    <button type="button" class="btn" id="welcomeBtn">
-                     Welcome Message
-                   </button>
+            <!-- QUICK LINKS -->
+            <div class="quick-links">
+                <div class="section-heading">
+                    <span>STUDENT SERVICES</span>
+                    <h2>Quick Links</h2>
                 </div>
 
-                <div class="service-card">
-                    <h3>Announcements</h3>
-                    <p>
-                        Stay updated with the latest university
-                        news and important announcements.
-                    </p>
-                    <a href="announcements.html">View Updates</a>
+                <a href="about.html" class="quick-link-card">
+                    <span class="quick-icon">🏫</span>
+                    <span>
+                        <strong>About Our Portal</strong>
+                        <small>Learn about our services</small>
+                    </span>
+                    <b>→</b>
+                </a>
+
+                <a href="announcements.html" class="quick-link-card">
+                    <span class="quick-icon">📢</span>
+                    <span>
+                        <strong>Announcements</strong>
+                        <small>Read university updates</small>
+                    </span>
+                    <b>→</b>
+                </a>
+
+                <a href="resources.html" class="quick-link-card">
+                    <span class="quick-icon">📚</span>
+                    <span>
+                        <strong>Study Resources</strong>
+                        <small>Find learning materials</small>
+                    </span>
+                    <b>→</b>
+                </a>
+
+                <a href="contact.html" class="quick-link-card">
+                    <span class="quick-icon">🤝</span>
+                    <span>
+                        <strong>Student Support</strong>
+                        <small>Get help and assistance</small>
+                    </span>
+                    <b>→</b>
+                </a>
+
+                <a href="resources.html#study-guides" class="quick-link-card">
+                    <span class="quick-icon">📝</span>
+                    <span>
+                        <strong>Study Guides</strong>
+                        <small>Improve your learning</small>
+                    </span>
+                    <b>→</b>
+                </a>
+
+                <a href="contact.html" class="quick-link-card">
+                    <span class="quick-icon">✉️</span>
+                    <span>
+                        <strong>Contact Us</strong>
+                        <small>Send us your questions</small>
+                    </span>
+                    <b>→</b>
+                </a>
+            </div>
+
+            <!-- RIGHT CONTENT -->
+            <div class="home-main-content">
+
+                <div class="welcome-feature">
+                    <div>
+                        <span>LEARN • CONNECT • SUCCEED</span>
+                        <h2>Your Academic Journey Starts Here</h2>
+                        <p>
+                            Discover useful information and services
+                            designed to support your university life.
+                        </p>
+                        <a href="about.html">Discover More →</a>
+                    </div>
                 </div>
 
-                <div class="service-card">
-                    <h3>Academic Resources</h3>
-                    <p>
-                        Find useful academic materials
-                        and student learning resources.
-                    </p>
-                    <a href="resources.html">Explore Resources</a>
-                </div>
+                <!-- ANNOUNCEMENTS -->
+                <section class="home-announcements">
+                    <div class="home-section-title">
+                        <div>
+                            <span>STAY INFORMED</span>
+                            <h2>Latest University Updates</h2>
+                        </div>
+                        <a href="announcements.html">View All →</a>
+                    </div>
 
-                <div class="service-card">
-                    <h3>Student Support</h3>
-                    <p>
-                        Contact us for questions,
-                        feedback and student assistance.
-                    </p>
-                    <a href="contact.html">Contact Us</a>
-                </div>
+                    <article class="announcement-preview">
+                        <div class="announcement-date">📅</div>
+                        <div>
+                            <h3>University Announcements</h3>
+                            <p>
+                                Visit the announcements page to read
+                                important university notices and updates.
+                            </p>
+                        </div>
+                    </article>
 
+                    <article class="announcement-preview">
+                        <div class="announcement-date">📚</div>
+                        <div>
+                            <h3>Academic Learning Resources</h3>
+                            <p>
+                                Explore study materials, learning guides
+                                and useful academic resources.
+                            </p>
+                        </div>
+                    </article>
+
+                    <article class="announcement-preview">
+                        <div class="announcement-date">🤝</div>
+                        <div>
+                            <h3>Student Support Services</h3>
+                            <p>
+                                Contact our portal for questions,
+                                feedback and student assistance.
+                            </p>
+                        </div>
+                    </article>
+                </section>
             </div>
         </section>
-        <section class="updates">
-    <h2>Latest University Updates</h2>
-    <p>
-        Stay informed about university news, academic activities,
-        important notices and student events.
-    </p>
-    <a href="announcements.html" class="btn">
-        View All Announcements
-    </a>
-</section>
+
+        <!-- BOTTOM FEATURE SECTION -->
+        <section class="home-bottom">
+            <div>
+                <span>YOUR SUCCESS MATTERS</span>
+                <h2>Everything You Need in One Place</h2>
+                <p>
+                    Stay connected with your academic information,
+                    learning materials and student services.
+                </p>
+            </div>
+            <a href="resources.html" class="home-primary-btn">
+                Explore Resources →
+            </a>
+        </section>
+
     </main>
 
-    <!-- Footer -->
+    <!-- FOOTER -->
     <footer>
-        <p>&copy; <span id="currentYear"></span>
-           Student Information Portal. All rights reserved.</p>
+        <p>
+            &copy; <span id="currentYear"></span>
+            Student Information Portal. All rights reserved.
+        </p>
     </footer>
 
     <script src="js/script.js"></script>
