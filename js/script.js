@@ -1,8 +1,4 @@
 
-// ======================================
-// STUDENT INFORMATION PORTAL
-// JavaScript Functionality
-// ======================================
 
 // 1. Mobile Navigation Menu
 const menuBtn = document.getElementById("menuBtn");
