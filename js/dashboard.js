@@ -9,4 +9,15 @@ document.addEventListener("DOMContentLoaded", function () {
 
     document.getElementById("registeredStudents").textContent =
         students.length;
+
+    const logoutBtn = document.getElementById("logoutBtn");
+
+    if (logoutBtn) {
+        logoutBtn.addEventListener("click", function () {
+            localStorage.removeItem("loggedIn");
+            localStorage.removeItem("currentUser");
+
+            window.location.href = "login.html";
+        });
+    }
 });
