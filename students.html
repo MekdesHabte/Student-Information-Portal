@@ -1,0 +1,55 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registered Students</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+    <nav class="navbar">
+        <div class="logo">🎓 Student Portal</div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="dashboard.html">Dashboard</a></li>
+            <li><a href="students.html" class="active">Students</a></li>
+            <li><a href="register.html">Register</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main class="dashboard-container">
+    <h1>Registered Students</h1>
+    <p>View student registration information.</p>
+
+    <div class="auth-card">
+        <input type="text" id="studentSearch"
+               placeholder="Search by name or student ID">
+
+        <div style="overflow-x:auto">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Full Name</th>
+                        <th>Student ID</th>
+                        <th>Email</th>
+                    </tr>
+                </thead>
+                <tbody id="studentsTable"></tbody>
+            </table>
+        </div>
+
+        <p id="noStudents"></p>
+    </div>
+</main>
+
+<footer>
+    <p>© Student Information Portal. All rights reserved.</p>
+</footer>
+
+<script src="js/students.js"></script>
+</body>
+</html>

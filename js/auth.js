@@ -1,5 +1,4 @@
 
-// Student Registration Form
 const registerForm = document.getElementById("registerForm");
 
 if (registerForm) {
@@ -19,7 +18,29 @@ if (registerForm) {
             return;
         }
 
-        message.textContent = "Registration form submitted successfully!";
+        let students = JSON.parse(localStorage.getItem("students") || "[]");
+
+        const alreadyRegistered = students.some(
+            student => student.studentId === studentId
+        );
+
+        if (alreadyRegistered) {
+            message.textContent = "This Student ID is already registered!";
+            message.style.color = "red";
+            return;
+        }
+
+        // Save student information, not passwords
+        const newStudent = {
+            studentName: studentName,
+            studentId: studentId,
+            email: email
+        };
+
+        students.push(newStudent);
+        localStorage.setItem("students", JSON.stringify(students));
+
+        message.textContent = "Registration successful!";
         message.style.color = "green";
 
         registerForm.reset();

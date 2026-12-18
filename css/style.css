@@ -1221,3 +1221,130 @@ footer p {
     font-weight: bold;
 }
 
+/* DASHBOARD DESIGN */
+.dashboard-container {
+    max-width: 1100px;
+    margin: 50px auto;
+    padding: 30px;
+}
+
+.dashboard-container h1 {
+    color: #28235f;
+    font-size: 32px;
+    margin-bottom: 12px;
+}
+
+.dashboard-container > p {
+    color: #65758b;
+    margin-bottom: 25px;
+}
+
+.dashboard-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+    margin: 30px 0;
+}
+
+.dashboard-card {
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+    border-left: 5px solid #7657cf;
+}
+
+.dashboard-card h3 {
+    color: #555;
+    font-size: 17px;
+}
+
+.dashboard-card p {
+    color: #7657cf;
+    font-size: 35px;
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+.dashboard-welcome {
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.06);
+    margin-top: 30px;
+}
+
+.dashboard-welcome h2 {
+    color: #28235f;
+    margin-bottom: 15px;
+}
+
+.dashboard-welcome .btn {
+    display: inline-block;
+    margin: 15px 10px 0 0;
+    padding: 12px 20px;
+    background: #7657cf;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+}
+
+.dashboard-welcome .btn:hover {
+    background: #5d40b0;
+}
+
+/* RESPONSIVE DESIGN */
+@media (max-width: 700px) {
+    .dashboard-cards {
+        grid-template-columns: 1fr;
+    }
+
+    .dashboard-container {
+        padding: 20px;
+    }
+}
+/* STUDENTS PAGE IMPROVEMENTS */
+
+.auth-card {
+    overflow-x: auto;
+}
+
+.auth-card table {
+    width: 100%;
+    min-width: 550px;
+    border-collapse: collapse;
+}
+
+.auth-card th,
+.auth-card td {
+    padding: 16px 20px;
+    text-align: left;
+    border-bottom: 1px solid #e5e5ef;
+    white-space: nowrap;
+}
+
+.auth-card th {
+    background: #7657cf;
+    color: white;
+}
+
+.auth-card th:first-child {
+    border-radius: 8px 0 0 0;
+}
+
+.auth-card th:last-child {
+    border-radius: 0 8px 0 0;
+}
+
+.auth-card tbody tr:hover {
+    background: #f2efff;
+}
+
+#studentSearch {
+    max-width: 100%;
+    width: 100%;
+    box-sizing: border-box;
+    margin-bottom: 20px;
+}
+
+

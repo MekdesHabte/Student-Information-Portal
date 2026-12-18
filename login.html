@@ -1,0 +1,51 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Login</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+    <nav class="navbar">
+        <div class="logo">🎓 Student Portal</div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="dashboard.html">Dashboard</a></li>
+            <li><a href="register.html">Register</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main class="auth-container">
+    <div class="auth-card">
+        <h1>Student Login</h1>
+        <p>Welcome back to your Student Portal.</p>
+
+        <form id="loginForm">
+            <label for="loginEmail">Email Address</label>
+            <input type="email" id="loginEmail" required>
+
+            <label for="loginPassword">Password</label>
+            <input type="password" id="loginPassword" required>
+
+            <button type="submit" class="btn">Login</button>
+            <p id="loginMessage"></p>
+        </form>
+
+        <p>Don't have an account?
+            <a href="register.html">Register here</a>
+        </p>
+    </div>
+</main>
+
+<footer>
+    <p>© Student Information Portal. All rights reserved.</p>
+</footer>
+
+<script src="js/login.js"></script>
+</body>
+</html>

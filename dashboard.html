@@ -1,0 +1,59 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Dashboard</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+    <nav class="navbar">
+        <div class="logo">🎓 Student Portal</div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="dashboard.html" class="active">Dashboard</a></li>
+            <li><a href="students.html">Students</a></li>
+            <li><a href="register.html">Register</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main class="dashboard-container">
+    <h1>Student Dashboard</h1>
+    <p>Welcome to your Student Information Portal.</p>
+
+    <section class="dashboard-cards">
+        <div class="dashboard-card">
+            <h3>Total Students</h3>
+            <p id="totalStudents">0</p>
+        </div>
+
+        <div class="dashboard-card">
+            <h3>Registered Students</h3>
+            <p id="registeredStudents">0</p>
+        </div>
+
+        <div class="dashboard-card">
+            <h3>Portal Status</h3>
+            <p>Active</p>
+        </div>
+    </section>
+
+    <section class="dashboard-welcome">
+        <h2>Welcome, Student!</h2>
+        <p>Manage your student information from this portal.</p>
+        <a href="students.html" class="btn">View Students</a>
+        <a href="register.html" class="btn">Register Student</a>
+    </section>
+</main>
+
+<footer>
+    <p>© Student Information Portal. All rights reserved.</p>
+</footer>
+
+<script src="js/dashboard.js"></script>
+</body>
+</html>
